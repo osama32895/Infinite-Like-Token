@@ -10,6 +10,10 @@
 
 *Bypass rate limits, aggregate dozens of free API keys (Google Gemini, Groq, Nvidia NIM, OpenRouter, Cerebras), run Claude Code / Codex CLI with zero cost, and reverse-engineer any binary with REA Studio.*
 
+<br>
+
+![Infinite-Like-Token App Screenshot](app-screenshot.png)
+
 </div>
 
 ---
