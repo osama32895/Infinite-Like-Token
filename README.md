@@ -1,14 +1,14 @@
 ﻿<div align="center">
 
 # ⚡ Infinite-Like-Token
-### The Ultimate Open-Source Zero-Cost Multi-Agent AI Coding Hub & Universal Proxy
+### Open-Source Multi-Agent AI Coding Hub & Universal Local Proxy
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 | [![.NET 8.0](https://img.shields.io/badge/.NET-8.0-purple.svg)](https://dotnet.microsoft.com/)
 | [![Python 3.11+](https://img.shields.io/badge/Python-3.11+-yellow.svg)](https://python.org)
 | [![LiteLLM Proxy](https://img.shields.io/badge/LiteLLM-Proxy-orange.svg)](https://github.com/BerriAI/litellm)
 
-*Bypass rate limits, aggregate dozens of free API keys (Google Gemini, Groq, Nvidia NIM, OpenRouter, Cerebras), run Claude Code / Codex CLI with zero cost, and reverse-engineer any binary with REA Studio.*
+*Load-balance across multiple AI providers (Google Gemini, Groq, Nvidia NIM, OpenRouter, Cerebras, GitHub Models), route prompts by task complexity, integrate with Claude Code / Codex CLI, and inspect binaries with REA Studio.*
 
 <br>
 
@@ -20,7 +20,7 @@
 
 ## 🌟 Overview
 
-**Infinite-Like-Token** combines the Free Claude Code (FCC) local bridge concept with LiteLLM's multi-key load-balancing proxy and a dynamic Task Complexity Classifier. It allows developers and non-technical users alike to leverage elite AI models (DeepSeek-R1, Llama 3.3 70B, Gemini 2.5 Pro/Flash) indefinitely across multiple free-tier provider accounts without paying a dime.
+**Infinite-Like-Token** combines a local CLI bridge with LiteLLM's multi-key load-balancing proxy and a dynamic Task Complexity Classifier. It helps developers manage API keys across multiple providers, automatically route requests to the most suitable model tier, and work across coding and analysis workflows from a single desktop workspace.
 
 ---
 
@@ -72,7 +72,7 @@ Google AI Studio             Groq / Nvidia NIM             OpenRouter / Cerebras
 
 ---
 
-## 🔑 Where to Get Free API Keys
+## 🔑 Supported Providers & API Keys
 
 | Provider | Free Tier Highlights | Get Your Free Key |
 | :--- | :--- | :--- |
@@ -96,7 +96,7 @@ npx infiniteliketoken
 1. Download `InfiniteLikeToken-win-x64.zip` from the Releases page.
 2. Extract and run `InfiniteLikeToken.UI.exe`.
 3. Navigate to **Setup & Runtime Wizard** and click **⚡ 1-Click Auto-Install & Repair Everything**.
-4. Add your free API keys in **Infinite Key Pool**, and start coding in **Monster Coding Chat**!
+4. Add your API keys in **Infinite Key Pool**, and start coding in **Main Coding Chat**!
 
 ---
 
