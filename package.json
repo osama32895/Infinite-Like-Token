@@ -1,0 +1,24 @@
+{
+  "name": "infiniteliketoken",
+  "version": "1.0.0",
+  "description": "An open-source multi-agent AI coding hub and universal local proxy with intelligent task routing and encrypted key management.",
+  "keywords": [],
+  "homepage": "https://github.com/osama32895/Infinite-Like-Token#readme",
+  "bugs": {
+    "url": "https://github.com/osama32895/Infinite-Like-Token/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/osama32895/Infinite-Like-Token.git"
+  },
+  "license": "MIT",
+  "author": "Osama",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "bin": {
+    "infiniteliketoken": "./bin/cli.js"
+  }
+}
